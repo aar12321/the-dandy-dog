@@ -1,0 +1,37 @@
+{
+  "business": "The Dandy Dog",
+  "vertical": "pet",
+  "category": "Pet groomer",
+  "city": "Chula Vista CA",
+  "slug": "the-dandy-dog",
+  "art_direction": "Berry pink pet spa; playful editorial",
+  "theme_key": "berry-paw",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#241820",
+    "paper": "#FFF8FA",
+    "accent": "#E91E63",
+    "secondary": "#7E57C2"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(619) 392-2196",
+    "address": "1421-B Hilltop Dr, Chula Vista CA 91911",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
